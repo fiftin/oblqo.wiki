@@ -1,1 +1,1 @@
-Welcome to the oblqo wiki!
+[How to add user for Amazon Glacier](https://github.com/fiftin/oblqo/wiki/How-to-add-user-for-Amazon-Glacier)

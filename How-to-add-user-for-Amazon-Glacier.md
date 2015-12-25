@@ -41,6 +41,5 @@ On this page you can add any policies for your user. Enter **glacier** to search
 ![sec_cred_panel](https://raw.githubusercontent.com/fiftin/how-to-add-user-for-amazon-glacier/master/glacieruser_add_policy.png)
 
 
-Great! Now you left to set up the connection in **Oblqo**.
-
+Great! Now you left to [set up the connection](https://github.com/fiftin/oblqo/wiki/How-configure-connection-with-using-Credentials-file) in **Oblqo**.
 

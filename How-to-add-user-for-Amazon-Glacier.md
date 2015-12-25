@@ -16,12 +16,12 @@ Ok, now you can see list of your users. Click button **Create New User**.
 ![sec_cred_panel](https://raw.githubusercontent.com/fiftin/how-to-add-user-for-amazon-glacier/master/users.png)
 
 
-Now you on page for creating some new users. Enter name your Glacier user and press **Create** button.
+Now you on page for creating some new users. Enter name your Glacier user and click **Create** button.
 
 ![sec_cred_panel](https://raw.githubusercontent.com/fiftin/how-to-add-user-for-amazon-glacier/master/new_user.png)
 
 
-Your user created. Press **Download Credentials** button to save access data for your new user then **Close**.
+Your user created. Click **Download Credentials** button to save access data for your new user then **Close**.
 
 ![sec_cred_panel](https://raw.githubusercontent.com/fiftin/how-to-add-user-for-amazon-glacier/master/new_user_download_cred.png)
 

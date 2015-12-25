@@ -1,4 +1,4 @@
-Open downloaded credentials file (named credentials.csv) with any text editor.
+Open downloaded credentials file (named **credentials.csv**) with any text editor.
 
 Open Oblqo connection settings or Add new connection.
 

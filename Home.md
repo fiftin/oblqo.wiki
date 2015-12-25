@@ -1,3 +1,3 @@
 [How to add user for Amazon Glacier](https://github.com/fiftin/oblqo/wiki/How-to-add-user-for-Amazon-Glacier)
 
-[How configure connection with using Credentials file](https://github.com/fiftin/oblqo/wiki/How-configure-connection-with-using-Credentials-file)
+[How to configure connection with using Credentials file](https://github.com/fiftin/oblqo/wiki/How-configure-connection-with-using-Credentials-file)
